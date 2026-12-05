@@ -83,7 +83,7 @@ Almost every line in the right column isn't just "trendier" — it's a way to av
 <figure class="review-chart">
 <svg viewBox="0 0 640 190" width="640" height="190" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="timeline-title timeline-desc" xmlns="http://www.w3.org/2000/svg">
   <title id="timeline-title">10-year journey, 2016 → 2026</title>
-  <desc id="timeline-desc">2016 junior at KODE, 2018 first talks and growth into a tech lead, 2021 own tools and CI/CD, 2023 leveling framework and department lead, 2026 senior, mentor, and a personal blog</desc>
+  <desc id="timeline-desc">2016 junior at KODE, 2018 first talks and growth into a tech lead, 2021 own tools and CI/CD, 2023 leveling framework, 2025 department lead, 2026 mentor, and a personal blog</desc>
   <style>
     .review-chart text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     .review-chart .year  { fill: var(--primary, #1e1e1e); font-size: 14px; font-weight: 600; }
@@ -118,14 +118,14 @@ Almost every line in the right column isn't just "trendier" — it's a way to av
   <line class="tick" x1="445" y1="101" x2="445" y2="124"></line>
   <text class="year" x="445" y="145" text-anchor="middle">2023</text>
   <text class="label" x="445" y="70" text-anchor="middle">
-    <tspan x="445" dy="0">Leveling framework,</tspan>
-    <tspan x="445" dy="14">department lead</tspan>
+    <tspan x="445" dy="0">Leveling</tspan>
+    <tspan x="445" dy="14">framework</tspan>
   </text>
   <circle class="dot" cx="570" cy="95" r="6"></circle>
   <line class="tick" x1="570" y1="89" x2="570" y2="66"></line>
-  <text class="year" x="570" y="52" text-anchor="middle">2026</text>
+  <text class="year" x="570" y="52" text-anchor="middle">2025–26</text>
   <text class="label" x="570" y="118" text-anchor="middle">
-    <tspan x="570" dy="0">Senior,</tspan>
+    <tspan x="570" dy="0">Department lead,</tspan>
     <tspan x="570" dy="15">mentor, blog</tspan>
   </text>
 </svg>
@@ -135,9 +135,9 @@ Almost every line in the right column isn't just "trendier" — it's a way to av
 Ten years have passed since that competition project — and the route turned out to be an eventful one. I started as the junior who wrote all that code above, and gradually grew into a senior, tech lead, and mentor. Here's a short rundown of what I've been up to all this time.
 
 <div class="stat-strip">
-<div class="stat-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg><span class="stat-num">~18</span><span class="stat-label">projects shipped</span></div>
-<div class="stat-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg><span class="stat-num">~24</span><span class="stat-label">engineers led</span></div>
-<div class="stat-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41L13.42 20.58a2 2 0 0 1-2.83 0L2.59 12.58a2 2 0 0 1-.59-1.42V6a2 2 0 0 1 2-2h5.17a2 2 0 0 1 1.42.59l8 8a2 2 0 0 1 0 2.83z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg><span class="stat-num">30</span><span class="stat-label">competency domains mapped</span></div>
+<div class="stat-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg><span class="stat-num">~19</span><span class="stat-label">projects shipped</span></div>
+<div class="stat-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg><span class="stat-num">~26</span><span class="stat-label">engineers led</span></div>
+<div class="stat-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41L13.42 20.58a2 2 0 0 1-2.83 0L2.59 12.58a2 2 0 0 1-.59-1.42V6a2 2 0 0 1 2-2h5.17a2 2 0 0 1 1.42.59l8 8a2 2 0 0 1 0 2.83z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg><span class="stat-num">33</span><span class="stat-label">competency domains mapped</span></div>
 <div class="stat-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg><span class="stat-num">2</span><span class="stat-label">open-source Gradle plugins</span></div>
 <div class="stat-tile"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg><span class="stat-num">2</span><span class="stat-label">conference talks</span></div>
 </div>
@@ -191,7 +191,7 @@ Some of this is internal tooling with no public links, but the logic is the same
 ## Teaching and Mentoring
 The further along I got, the more I was drawn not just to writing code, but to passing on what I'd learned:
 * recorded a mini Kotlin course (11 lessons for beginners) for an online school about six years ago — it's not publicly available, unfortunately, but I've [told the story](https://www.linkedin.com/posts/rinekri_i-unlocked-an-old-memory-about-how-i-recorded-activity-7209637327516708865-4o_m) of recording it separately;
-* launched an internship and mentoring program in the department — the very one I now use to run future juniors through, with 12+ mentees having gone through it by now, including hosting a live masterclass for internship applicants;
+* launched an internship and mentoring program in the department — the very one I now use to run future juniors through, with 13 mentees having gone through it by now, including hosting a live masterclass for internship applicants;
 * introduced code review where there wasn't any, and restarted internal tech talks as a recurring biweekly series;
 * set up regular company-wide biweekly 1-on-1s (remote employees included), took on department documentation, started interviewing candidates, and put quarterly performance reviews in place for the whole department, not just newcomers.
 
