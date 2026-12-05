@@ -18,14 +18,14 @@ date_end = "present"
 [[employment]]
 company = "KODE"
 role = "Team Lead"
-date_start = 2020
+date_start = 2019
 date_end = 2025
 
 [[employment]]
 company = "KODE"
 role = "Android Developer"
 date_start = 2016
-date_end = 2020
+date_end = 2019
 
 [[education]]
 school = "Kaliningrad Technical State University"
