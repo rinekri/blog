@@ -15,4 +15,12 @@ Last updated: December 6, 2026.
 - Access tokens are stored only on my own server and are never shared or sold. Data received through YouTube API Services is used only to publish to and show statistics for my channel.
 - YouTube API Services are used: see the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy). Access can be revoked at any time at [Google security settings](https://security.google.com/settings/security/permissions).
 
+## Data deletion {#data-deletion}
+
+rinekri publisher stores only access tokens for my own accounts and the posts I publish. To remove its access and the stored tokens:
+
+- Facebook, Instagram and Threads: remove "rinekri publisher" / "rinekri threads" in [Facebook settings → Business integrations](https://www.facebook.com/settings?tab=business_tools) or in Threads/Instagram settings → Website permissions. The tokens stop working immediately, and I delete them from my server.
+- YouTube and other Google services: [Google security settings](https://security.google.com/settings/security/permissions).
+- Any other request: see the contact on the about page, deletion is done within 30 days.
+
 Contact: see the [about page](@/about/_index.md).
