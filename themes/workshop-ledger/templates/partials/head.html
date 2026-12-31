@@ -47,9 +47,13 @@
 {% if page.extra.cover %}
   {% set og_image = cover_image_url %}
   {% set og_image_landscape = true %}
-{% elif current_path | default(value="") == "/" and config.extra.home_og_image %}
+{% elif section.extra.og_image %}
+  {% set og_image = config.base_url ~ "/" ~ section.extra.og_image %}
+  {% set og_image_landscape = true %}
+{% elif config.extra.home_og_image %}
   {# Social crawlers (LinkedIn, etc.) can't render the live hero canvas —
-     this is a static screenshot of it, kept in sync by hand. #}
+     this is a static screenshot of it, kept in sync by hand. Every page
+     without its own image uses it: link previews crop the portrait's head. #}
   {% set og_image = config.base_url ~ "/" ~ config.extra.home_og_image %}
   {% set og_image_landscape = true %}
 {% else %}
