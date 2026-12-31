@@ -2,7 +2,7 @@
 # "card" items render in the .anchors grid (flagship/most-interesting per group, with a
 # generative fingerprint canvas); "row" items render in the denser .prow list below.
 
-lead_strip = "Alongside engineering work, I lead <b>KODE's Android department — 26 people</b> (grown from 17 over 2025). <a href=\"/leadership/\">More on hiring, mentorship, and grading →</a>"
+lead_strip = "Alongside engineering work, I led <b>KODE's Android department — 26 people</b> (grown from 17 over 2025) until the end of 2026. <a href=\"/leadership/\">More on hiring, mentorship, and grading →</a>"
 lead_strip_secondary = "Prefer a different view? Browse the <a href=\"/stack/\">stack wall</a> or the <a href=\"/graph/\">project graph</a> →"
 #
 # Additional fields (added for /resume/, see data/resume.toml):
@@ -90,7 +90,7 @@ label = "Commercial"
   company = "KODE"
   role = "Team Lead"
   date_start = 2022
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   architecture = "MVP-style client (Dagger DI, Moxy presentation layer, Cicerone navigation) on top of a proprietary SIP calling SDK, plus a separate cross-product design-system library — outstaff engagement embedded directly in the client's product team, not a delivered-and-handed-off project."
   features = [
@@ -123,7 +123,7 @@ label = "Commercial"
   company = "KODE"
   role = "Team Lead"
   date_start = 2021
-  date_end = "present"
+  date_end = 2026
   category = "feature"
   architecture = 'Feature work sits on top of a large legacy C++ mapping core exposed to Android via hand-written JNI; newer feature modules layer Compose plus a modular core/feature split over the untouched legacy engine.'
   features = [
@@ -153,7 +153,7 @@ label = "Commercial"
   company = "KODE"
   role = "Team Lead"
   date_start = 2024
-  date_end = "present"
+  date_end = 2026
   category = "feature"
   features = [
     '<strong>Restructured feature modules</strong> by purpose (map, tickets, a new business module) as part of the module cleanup.',
@@ -563,7 +563,7 @@ label = "Open Source"
   company = "KODE"
   role = "Team Lead"
   date_start = 2022
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   home_feature = true
   stars = "11"
@@ -592,7 +592,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   architecture = 'Layered plugin system (core → plugins-core → plugins-extended → plugins-ai) with AI providers wrapped in Decorator layers for caching, fallback, and multi-model consensus.'
   features = [
@@ -643,7 +643,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   stars = "1"
   features = [
@@ -671,7 +671,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "feature"
   features = [
     '<strong>Added Showkase previews</strong> for the existing component gallery.',
@@ -696,7 +696,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   features = [
     '<strong>Built a pattern optimizer</strong> — auto-atomicization, dead-branch elimination, and alternation factoring.',
@@ -722,7 +722,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   features = [
     "<strong>Built a stack detector</strong> that reads a project's version catalog to identify its DI framework, navigation library, networking stack, and KMP UI split.",
@@ -748,7 +748,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   features = [
     '<strong>Built the devops-facing layer</strong> — runner topology config plus host-side maintenance scripts (metrics, image pruning, stale-emulator sweep) for a three-runner fleet.',
@@ -774,7 +774,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   architecture = 'The same three build servers double as the egress point for their own proxy traffic and the target of their own monitoring — compute, network, and observability sharing one fleet.'
   features = [
@@ -802,7 +802,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   features = [
     '<strong>Added a database scope</strong> with SQLDelight migration-safety rules — sequential migration numbering, ALTER-TABLE-only changes, required defaults on NOT NULL columns, and a DROP COLUMN ban.',
@@ -827,7 +827,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   features = [
     '<strong>Built a consistency-check tool</strong> that flags zero-hour days, anomalous hours, and duplicate entry descriptions.',
@@ -855,7 +855,7 @@ label = "Open Source"
   company = "KODE"
   role = "Team Lead"
   date_start = 2023
-  date_end = "present"
+  date_end = 2026
   category = "feature"
   features = [
     '<strong>Fixed a Windows-only path-resolution bug</strong> in the schema-directory lookup.',
@@ -882,7 +882,7 @@ label = "Open Source"
   company = "KODE"
   role = "Android Department Lead"
   date_start = 2026
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   architecture = "Mirrors the apt original's module boundaries — annotation-rule/util helpers, a presenter-binder generator, a view-state generator, and a MoxyReflector generator — with generic View/Presenter resolution ported from Types.asMemberOf to KSP's Resolver.asMemberOf."
   features = [
@@ -910,7 +910,7 @@ label = "Open Source"
   company = "KODE"
   role = "Team Lead"
   date_start = 2023
-  date_end = "present"
+  date_end = 2026
   category = "architecture"
   features = [
     '<strong>Added Java 17 support</strong> and git-lfs to the image, alongside build-tools path/version fixes.',

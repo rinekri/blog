@@ -13,7 +13,7 @@
 # would print literally instead of being evaluated. Internal links here
 # also don't get zola check's build-time link validation as a result.
 
-lead_strip = "I'm Ilia — an Android engineer, currently leading KODE's Android department, though becoming a manager was never really the plan. I also can't stop building infrastructure, at work and at home, whether anyone asked me to or not. This page covers what <a href=\"/resume/\">/resume/</a> doesn't."
+lead_strip = "I'm Ilia — an Android engineer. I spent ten years at KODE and led its Android department until the end of 2026, though becoming a manager was never really the plan. I also can't stop building infrastructure, at work and at home, whether anyone asked me to or not. This page covers what <a href=\"/resume/\">/resume/</a> doesn't."
 
 [[sections]]
 id = "arc"
@@ -23,7 +23,7 @@ portrait_ring = "career"
 
   [[sections.blocks]]
   type = "paragraph"
-  text = "Ten years in Android, all of them at KODE. I joined as a developer in 2016 and spent the next four years just learning the craft — junior to senior, one shipped project at a time. Became Team Lead in 2020, and by 2025 I was leading the whole Android department, 26 people, split across deputies handling day-to-day people management and tech leads running the technical vertical."
+  text = "My first ten years in Android were all at KODE. I joined as a developer in 2016 and spent the next three years just learning the craft — junior to senior, one shipped project at a time. Became Team Lead in 2019, and by 2025 I was leading the whole Android department, 26 people, split across deputies handling day-to-day people management and tech leads running the technical vertical."
 
   [[sections.blocks]]
   type = "arc"
@@ -31,7 +31,7 @@ portrait_ring = "career"
     year = 2016
     note = "Developer"
     [[sections.blocks.nodes]]
-    year = 2020
+    year = 2019
     note = "Team Lead"
     [[sections.blocks.nodes]]
     year = 2025

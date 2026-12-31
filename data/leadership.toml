@@ -6,7 +6,7 @@
 # this page's actual org depth, not a generic recursive tree; Tera macros
 # can't self-recurse in this Zola version), "outlook".
 
-lead_strip = "I lead KODE's Android department — <b>26 people</b> as of early 2026, grown from 17 over the course of 2025. Below is what I actually do besides writing code."
+lead_strip = "I led KODE's Android department until the end of 2026. It grew from 17 to <b>26 people</b> over the course of 2025. Below is what I actually did there besides writing code."
 
 [growth_strip]
 total = 26
@@ -48,7 +48,7 @@ label = "Mentorship"
 
   [[sections.blocks]]
   type = "paragraph"
-  text = "I curate a mentorship program — five mentors, including myself, take an intern through interview → test review → closing meeting. <b>13</b> have been through it. In practice the ceiling is around 4 mentees per mentor per year at that pace; a hired mentee reaches full productivity in about a year. A regular (non-mentee) internship is shorter — 1 to 1.5 months active, roughly 3.5 months total including prep."
+  text = "I curated a mentorship program — five mentors, including myself, took an intern through interview → test review → closing meeting. <b>13</b> people went through it. In practice the ceiling was around 4 mentees per mentor per year at that pace; a hired mentee reaches full productivity in about a year. A regular (non-mentee) internship is shorter — 1 to 1.5 months active, roughly 3.5 months total including prep."
 
   [[sections.blocks]]
   type = "paragraph"
@@ -92,7 +92,7 @@ label = "Systems & infrastructure"
 
   [[sections.blocks]]
   type = "paragraph"
-  text = "Beyond process, I build the tooling the department runs on. I've documented the full employee lifecycle — hiring → onboarding → probation → performance review → offboarding — as department wiki, plus a separate 1-on-1 (O3) process, a salary-raise process, and monthly \"technologization\" tech sessions."
+  text = "Beyond process, I built the tooling the department ran on. I documented the full employee lifecycle — hiring → onboarding → probation → performance review → offboarding — as department wiki, plus a separate 1-on-1 (O3) process, a salary-raise process, and monthly \"technologization\" tech sessions."
 
   [[sections.blocks]]
   type = "paragraph"
@@ -132,7 +132,7 @@ label = "Org structure"
 
   [[sections.blocks]]
   type = "paragraph"
-  text = "Since 2025, two axes under me as Team Lead (strategy, final calls): two deputies running day-to-day people management for the two developer teams, and two tech leads running the technical vertical — architecture and code review — across both teams, not owning a team of their own."
+  text = "From 2025, two axes under me as department lead (strategy, final calls): two deputies running day-to-day people management for the two developer teams, and two tech leads running the technical vertical — architecture and code review — across both teams, not owning a team of their own."
 
   [[sections.blocks]]
   type = "arc"

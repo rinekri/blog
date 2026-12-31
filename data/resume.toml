@@ -4,7 +4,7 @@
 # portrait photos' alt text — the one place this exact string lives.
 
 full_name = "Ilia Nekrasov"
-summary = "Ten years building Android software, the last two leading KODE's Android department — 26 engineers, up from 17 in 2025. Shipped banking, fintech, VoIP, and mapping products for real user bases, and still write code personally: architecture for an AI-powered MR reviewer, internal Gradle/CI tooling, a grading platform built from scratch. I care about systems — code and teams alike — that keep working after the person who built them moves on."
+summary = "Ten years building Android software at KODE, the last two leading its Android department, which grew from 17 to 26 engineers in 2025. Shipped banking, fintech, VoIP, and mapping products for real user bases, and still write code personally: architecture for an AI-powered MR reviewer, internal Gradle/CI tooling, a grading platform built from scratch. I care about systems — code and teams alike — that keep working after the person who built them moves on."
 
 contact_email = "rinekri@gmail.com"
 location = "Lisbon, Portugal"
@@ -13,7 +13,7 @@ location = "Lisbon, Portugal"
 company = "KODE"
 role = "Android Department Lead"
 date_start = 2025
-date_end = "present"
+date_end = 2026
 
 [[employment]]
 company = "KODE"

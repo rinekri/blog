@@ -3,7 +3,6 @@
 {% block content %}
 {% set resume = load_data(path="data/resume.toml") %}
 {% set projects = load_data(path="data/projects.toml") %}
-{% set current_role = resume.employment | first %}
 
 {% set_global kode_items = [] %}
 {% for group in projects.groups %}
@@ -35,7 +34,7 @@
     </figure>
     <div class="resume-byline__body">
         <div class="resume-byline__info">
-            <span class="resume-byline__role">{{ current_role.role }}</span>
+            <span class="resume-byline__role">{{ config.extra.job_title }}</span>
             <span class="resume-byline__sep">&middot;</span>
             <span class="resume-byline__location">{{ resume.location | default(value="") }}</span>
             <span class="resume-byline__sep">&middot;</span>

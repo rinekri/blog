@@ -1,10 +1,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-{# Only the home page has no title of its own, so the role suffix is appended only here, sourced from data/resume.toml — config.title stays a bare name since it's reused as-is elsewhere (Person schema, footer copyright). #}
+{# Only the home page has no title of its own, so the role suffix is appended only here, from config.extra.job_title — config.title stays a bare name since it's reused as-is elsewhere (Person schema, footer copyright). #}
 {% set resume = load_data(path="data/resume.toml") %}
-{% set current_role = resume.employment | first %}
-{% set home_title = config.title ~ " — " ~ current_role.role %}
+{% set home_title = config.title ~ " — " ~ config.extra.job_title %}
 <title>{% if page.title %}{{ page.title }}{% elif section.title %}{{ section.title }}{% elif term %}{{ term.name }} — {{ config.title }}{% else %}{{ home_title }}{% endif %}</title>
 
 {% if page.keywords %}

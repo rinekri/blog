@@ -80,11 +80,14 @@ signature_seed = "rinekri"
 # to `author` when unset.
 portrait_seed = "ilia-nekrasov"
 
-hero_status_focus = "building internal AI tooling for code review and CI/CD infrastructure."
+# Headline title: home kicker, home <title>, resume byline, Person JSON-LD.
+job_title = "Android Team Lead / Engineering Manager"
+hero_role = "Ten years at KODE. Grew its Android department from 17 to 26 people, built AI tooling for code review and CI/CD infrastructure."
+hero_status_focus = "Built AI tooling for code review and CI/CD infrastructure."
 
 hero_stats = [
     { key = "years", label = "years in the profession", url = "$BASE_URL/resume/" },
-    { key = "team_size", label = "people on the team", url = "$BASE_URL/leadership/" },
+    { key = "team_size", label = "people in the department I led", url = "$BASE_URL/leadership/" },
     { key = "commercial_projects", label = "commercial projects", url = "$BASE_URL/projects/?group=commercial" },
     { key = "talks", label = "conference talks", url = "$BASE_URL/speaking/" },
 ]

@@ -14,11 +14,13 @@
   "@type": "Person",
   "@id": {{ person_id | json_encode() | safe }},
   "name": {{ resume.full_name | json_encode() | safe }},
-  "jobTitle": {{ current_role.role | json_encode() | safe }},
+  "jobTitle": {{ config.extra.job_title | json_encode() | safe }},
+{%- if current_role.date_end == "present" %}
   "worksFor": {
     "@type": "Organization",
     "name": {{ current_role.company | json_encode() | safe }}
   },
+{%- endif %}
   "url": {{ config.base_url | json_encode() | safe }},
   "image": {{ person_image | json_encode() | safe }},
   "knowsAbout": [

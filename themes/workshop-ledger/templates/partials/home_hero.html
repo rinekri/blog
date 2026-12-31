@@ -26,7 +26,6 @@
 {% set speaking = load_data(path="data/speaking.toml") %}
 {% set talks_count = speaking.talks | filter(attribute="type", value="Talk") | length %}
 {% set resume = load_data(path="data/resume.toml") %}
-{% set current_role = resume.employment | first %}
 {% set_global hero_chip_items = [] %}
 {% for group in resume.skills %}
 {% for item in group.items %}
@@ -38,9 +37,9 @@
 <section class="signature-hero" data-seeds='[{% for item in signature_items %}{"seed":{{ item.seed | json_encode() | safe }},"name":{{ item.name | json_encode() | safe }},"url":{{ item.url | default(value="") | json_encode() | safe }},"category":{{ item.category | default(value="feature") | json_encode() | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]'>
     <canvas class="signature-hero__canvas" aria-hidden="true"></canvas>
     <div class="signature-hero__content">
-        <span class="signature-hero__kicker">{{ current_role.role }} · {{ current_role.company }} · {{ config.extra.current_year - config.extra.career_start_year }} years in the profession</span>
+        <span class="signature-hero__kicker">{{ config.extra.job_title }} · {{ config.extra.current_year - config.extra.career_start_year }} years in the profession</span>
         <h1 class="signature-hero__name">{{ config.extra.hero_name_html | default(value=config.extra.hero_name) | safe }}</h1>
-        <p class="signature-hero__role">Leading the Android department ({{ config.extra.team_size }} people), {{ config.extra.hero_status_focus }}</p>
+        <p class="signature-hero__role">{{ config.extra.hero_role }}</p>
         <a class="signature-hero__cta" href="#numbers">See the work ↓</a>
         <div class="signature-hero__catfilter" role="group" aria-label="Highlight projects by category">
             <button type="button" class="signature-hero__catbtn is-active" data-cat="all"><span class="dot dot--feature"></span>All</button>

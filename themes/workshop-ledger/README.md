@@ -40,7 +40,7 @@ Identity & branding:
 | `portrait_seed` | Seed string for the about page's generative portrait pattern, falls back to `author` |
 
 Site chrome — see `config.toml` in this repo for full worked examples of
-each: `hero_status_focus`, `hero_stats`, `team_size`, `career_start_year`,
+each: `job_title`, `hero_role`, `hero_status_focus`, `hero_stats`, `team_size`, `career_start_year`,
 `current_year`, `tag_clusters`, `navigation`, `social_icons`,
 `cloudflare_analytics_token` (optional, omit to ship with analytics off),
 `extra.comment.utterances` (optional GitHub-issues comment widget), and the
