@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-header">
+    <div class="breadcrumbs"><a href="{{ config.base_url }}">Home</a></div>
+    <h1 class="section-display">{{ section.title }}</h1>
+</header>
+<article class="post-content">
+{{ section.content | safe }}
+</article>
+{% endblock content %}
